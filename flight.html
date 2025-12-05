@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flight Booking</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+    <link rel="stylesheet" href="flight.css">
+</head>
+
+<body>
+
+    
+    <nav class="navbar">
+        <h1 class="logo">
+            <a href="home.html">Travelo</a>
+            <i class="fa-solid fa-plane"></i>
+        </h1>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="bookings.html">Bookings</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </nav>
+
+  
+    <header class="header">
+        <img src="images/photo_2025-11-24_22-07-07.jpg" class="header-bg">
+
+        <h2 class="header-title">Book Your Flight</h2>
+
+        <img src="images/—Pngtree—beautiful white airplane illustration_4738343.png" 
+             class="plane">
+    </header>
+
+   
+    <div class="trip-switch">
+        <button class="active">Round Trip</button>
+        <button>One Way</button>
+    </div>
+
+   
+    <div class="form-container">
+
+        <label class="label">From</label>
+        <div class="input-box">
+            <i class="fa-solid fa-plane-departure"></i>
+            <select>
+                <option>Palestine</option>
+                <option>Egypt</option>
+                <option>Chicago</option>
+                <option>Saudi Arabia</option>
+                <option>Italy</option>
+                <option>Japan</option>
+                <option>India</option>
+                <option>Brazil</option>
+                <option>Jordan</option>
+                <option>New York</option>
+                <option>Los Angeles</option>
+            </select>
+        </div>
+
+        <label class="label">To</label>
+        <div class="input-box">
+            <i class="fa-solid fa-plane-arrival"></i>
+            <select>
+                <option>Egypt</option>
+                <option>Palestine</option>
+                <option>Chicago</option>
+                <option>Saudi Arabia</option>
+                <option>Italy</option>
+                <option>Japan</option>
+                <option>India</option>
+                <option>Brazil</option>
+                <option>Jordan</option>
+                <option>New York</option>
+                <option>Los Angeles</option>
+            </select>
+        </div>
+
+        <div class="two-inputs">
+            <div>
+                <label class="label">Departure</label>
+                <input type="date">
+            </div>
+
+            <div>
+                <label class="label">Return</label>
+                <input type="date">
+            </div>
+        </div>
+
+        <div class="two-inputs">
+            <div>
+                <label class="label">Passengers</label>
+                <input type="number" placeholder="Enter number of passengers" max="20" min="1">
+            </div>
+
+            <div>
+                <label class="label">Class</label>
+                <select>
+                    <option>Economy</option>
+                    <option>Business</option>
+                    <option>First Class</option>
+                </select>
+            </div>
+        </div>
+
+        <button class="book-btn">Book Now</button>
+    </div>
+
+    <footer class="foot">
+        <div class="part1">
+        <div class="about" id="about">
+            <h2>Travelo– About Us ✈️</h2>
+            <p>
+Travelo is a modern travel agency dedicated to
+ making every trip simple, comfortable, and unforgettable.
+We offer flight booking, hotel reservations,
+and customized travel packages designed to fit every traveler’s needs.</p>
+ <p>🎯 Our Mission: To make travel simple, accessible, and inspiring for everyone.</p>
+            <p>
+🌍 Our Vision: To become one of the leading travel companies globally,
+bringing people closer to the world through exceptional travel experiences.</p>
+        </div>
+
+        <div class="links">
+            <h2>Quick Links</h2>
+            <ul class="ul1">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="bookings.html">Bookings</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="contact">
+            <h2>Contact Us</h2>
+            <pre id="contact">
+123 Flavor Street
+Taste City, TC 12345
+Phone: (555) 123-4567
+Email: info@travelo.com
+            </pre>
+            <div class="social">
+                <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://web.whatsapp.com" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+        </div>
+
+        <div class="credits">
+            <p>© 2025 Travelo. All rights reserved.</p>
+            <p class="p2">Made with <span>❤️</span> by Hagar, Mariam and Nouran</p>
+        </div>
+    </footer>
+
+</body>
+</html>

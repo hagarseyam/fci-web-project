@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travelo – Hotel Booking</title>
+    <link rel="stylesheet" href="hotel.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>
+            <a href="home.html">Travelo</a>
+            <i class="fa-solid fa-plane"></i>
+        </h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="bookings.html">Bookings</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+        </ul>
+    </nav>
+
+    <!-- Header Section -->
+    <div class="header-section">
+        <img src="images/photo_2025-11-25_12-02-12.jpg" alt="Hotel background" class="bg-img">
+        <h2>Book Your Hotel</h2>
+    </div>
+
+    <!-- Room Type Buttons -->
+    <div class="room-type">
+        <button class="standard">Standard</button>
+        <button class="suite">Suite</button>
+    </div>
+
+    <!-- Hotel Booking Form -->
+    <div class="form-container">
+        <label for="destination">Destination</label>
+        <div class="input-group">
+            <i class="fa-solid fa-location-dot"></i>
+            <input type="text" id="destination" placeholder="Sharm El-Sheikh">
+        </div>
+
+        <div class="form-row">
+            <div class="col">
+                <label for="checkin">Check-in</label>
+                <input type="date" id="checkin">
+            </div>
+            <div class="col">
+                <label for="checkout">Check-out</label>
+                <input type="date" id="checkout">
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="col">
+                <label for="guests">Guests</label>
+                <input type="number" id="guests" placeholder="2">
+            </div>
+            <div class="col">
+                <label for="room">Room Type</label>
+                <select id="room">
+                    <option>Standard</option>
+                    <option>Deluxe</option>
+                    <option>Suite</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="mt-4">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Enter your full name">
+        </div>
+
+        <button type="submit" class="submit-btn">Book Now</button>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div id="about">
+            <h2>Travelo– About Us ✈️</h2>
+            <p>Travelo is a modern travel agency dedicated to making every trip simple, comfortable, and unforgettable. We offer flight booking, hotel reservations, and customized travel packages designed to fit every traveler’s needs.</p>
+            <p>🎯 Our Mission: To make travel simple, accessible, and inspiring for everyone.</p>
+            <p>🌍 Our Vision: To become one of the leading travel companies globally, bringing people closer to the world through exceptional travel experiences.</p>
+        </div>
+
+        <div>
+            <h2>Quick Links</h2>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="bookings.html">Bookings</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <div>
+            <h2>Contact Us</h2>
+            <p id="contact">
+123 Flavor Street<br>
+Taste City, TC 12345<br>
+Phone: (555) 123-4567<br>
+Email: info@travelo.com
+            </p>
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+
+        <p class="copyright">© 2025 Travelo. All rights reserved.</p>
+        <p class="credits">Made with <span>❤️</span> by Hagar, Mariam and Nouran</p>
+    </footer>
+
+</body>
+</html>
